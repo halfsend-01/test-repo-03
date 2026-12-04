@@ -1,0 +1,9 @@
+connections:
+    bt-openbao:
+        kind: vault
+        vault_address: https://visitor-winners-containers-containers.trycloudflare.com
+secrets:
+    OTEL_EXPORTER_OTLP_HEADERS:
+        connection: bt-openbao
+        vault_secrets:
+            - secret/data/fullsend-bt/s-fa941b95926ecfe4/trusted-otel_exporter_otlp_headers
